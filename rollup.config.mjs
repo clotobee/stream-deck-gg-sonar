@@ -14,14 +14,15 @@ const sdPlugin = "com.harleycodes.steelseries-gg-sonar.sdPlugin";
 const config = {
 	input: "src/plugin.ts",
 	output: {
-		file: `${sdPlugin}/bin/plugin.js`,
-		sourcemap: isWatching,
-		sourcemapPathTransform: (relativeSourcePath, sourcemapPath) => {
-			return url.pathToFileURL(
-				path.resolve(path.dirname(sourcemapPath), relativeSourcePath)
-			).href;
-		},
-	},
+        file: `${sdPlugin}/bin/plugin.js`,
+        inlineDynamicImports: true,
+        sourcemap: isWatching,
+        sourcemapPathTransform: (relativeSourcePath, sourcemapPath) => {
+                return url.pathToFileURL(
+                        path.resolve(path.dirname(sourcemapPath), relativeSourcePath)
+                ).href;
+        },
+},
 	plugins: [
 		json(),
 		{

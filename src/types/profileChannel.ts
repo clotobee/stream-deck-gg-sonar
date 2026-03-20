@@ -1,0 +1,1 @@
+export type ProfileChannel = "game" | "chat" | "media" | "aux" | "mic";

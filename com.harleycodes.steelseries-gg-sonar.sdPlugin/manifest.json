@@ -68,7 +68,21 @@
 					"Image": "imgs/actions/chatmix-action-padded-icon"
 				}
 			]
-		}
+		},
+{
+    "Name": "EQ Preset Switch",
+    "UUID": "com.harleycodes.steelseries-gg-sonar.eq-preset-switch",
+    "Icon": "imgs/actions/dial-action-icon",
+    "Tooltip": "Switch to a specific Sonar EQ preset.",
+    "Controllers": [
+        "Keypad"
+    ],
+    "States": [
+        {
+            "Image": "imgs/actions/dial-action-icon"
+        }
+    ]
+}
 	],
 	"Category": "SteelSeries GG Sonar",
 	"CategoryIcon": "imgs/plugin/plugin-category",
@@ -86,8 +100,8 @@
 		}
 	],
 	"Nodejs": {
-		"Version": "20",
-		"Debug": "enabled"
-	},
+    "Version": "24",
+    "Debug": "enabled"
+},
 	"UUID": "com.harleycodes.steelseries-gg-sonar"
 }
